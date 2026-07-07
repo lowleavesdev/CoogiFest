@@ -18,6 +18,6 @@ const items = [
   // { name: 'Festival Tee', mark: 'T1' },
   // { name: 'Poster', mark: 'P1' },
   // { name: 'Pass', mark: 'VIP' },
-  { name: 'Tickets', mark: '🎫', link: 'https://www.posh.vip' },
+  { name: 'Tickets', mark: '🎫', link: 'https://posh.vip/e/coogifest-2026' },
 ]
 </script>
